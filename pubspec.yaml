@@ -1,8 +1,8 @@
 name: fform_validator
 description: fform_validator is a Flutter package that helps you to validate your form fields (optional).
-version: 1.0.3
-homepage: https://github.com/AlexHCJP/fform_validator
-repository: https://github.com/AlexHCJP/fform_validator
+version: 1.0.4
+homepage: https://github.com/bangertstudio-kz/fform_validator
+repository: https://github.com/bangertstudio-kz/fform_validator
 
 environment:
   sdk: '>=2.12.0 <4.0.0'

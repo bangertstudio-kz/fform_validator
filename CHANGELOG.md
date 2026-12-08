@@ -1,3 +1,7 @@
+## 1.0.4
+
+- Repository moved to https://github.com/bangertstudio-kz/fform_validator
+
 ## 1.0.3
 
 - Change SDK constraints to `>=2.12.0 <3.0.0`.
